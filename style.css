@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400..800&family=Bitcount+Grid+Double:wght@100..900&family=Black+Ops+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playwrite+HU:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    background: #291515;
+    /* background: linear-gradient(75deg, rgb(20, 15, 15) 0%, rgb(81, 90, 86) 100%,rgba(237, 221, 83, 1) 100%); */
+}
+
+h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #f0eaea;
+    margin: 20px 0;
+    font-family: "Playwrite HU", cursive;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    height: 350px;
+    width: 300px;
+    background-color: rgb(165, 146, 139);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    text-align: center;
+    transition: all 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    cursor: pointer;
+}
+
+.card h2 {
+    font-family: "Winky Rough", sans-serif;
+    margin: 10px 0 5px;
+    font-size: 1.5em;
+}
+
+.card img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card p {
+    margin: 5px 0;
+    color: #1a1818;
+    font-size: 1em;
+    font-family: "Winky Rough", sans-serif;
+}
